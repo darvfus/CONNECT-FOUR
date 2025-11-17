@@ -1,0 +1,100 @@
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\bin\Debug\net8.0\appsettings.json
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\bin\Debug\net8.0\ConnectFour.staticwebassets.runtime.json
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\bin\Debug\net8.0\ConnectFour.staticwebassets.endpoints.json
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\bin\Debug\net8.0\ConnectFour.exe
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\bin\Debug\net8.0\ConnectFour.deps.json
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\bin\Debug\net8.0\ConnectFour.runtimeconfig.json
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\bin\Debug\net8.0\ConnectFour.dll
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\bin\Debug\net8.0\ConnectFour.pdb
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\obj\Debug\net8.0\ConnectFour.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\obj\Debug\net8.0\ConnectFour.AssemblyInfoInputs.cache
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\obj\Debug\net8.0\ConnectFour.AssemblyInfo.cs
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\obj\Debug\net8.0\ConnectFour.csproj.CoreCompileInputs.cache
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\obj\Debug\net8.0\ConnectFour.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\obj\Debug\net8.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\obj\Debug\net8.0\scopedcss\bundle\ConnectFour.styles.css
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\obj\Debug\net8.0\scopedcss\projectbundle\ConnectFour.bundle.scp.css
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\obj\Debug\net8.0\ConnectFour.dll
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\obj\Debug\net8.0\refint\ConnectFour.dll
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\obj\Debug\net8.0\ConnectFour.pdb
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\obj\Debug\net8.0\ConnectFour.genruntimeconfig.cache
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\obj\Debug\net8.0\ref\ConnectFour.dll
+C:\Users\elove\source\repos\ConnectFour\ConnectFour\obj\Debug\net8.0\scopedcss\Components\Board.razor.rz.scp.css
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\bin\Debug\net8.0\appsettings.json
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\bin\Debug\net8.0\ConnectFour.staticwebassets.runtime.json
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\bin\Debug\net8.0\ConnectFour.staticwebassets.endpoints.json
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\bin\Debug\net8.0\ConnectFour.exe
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\bin\Debug\net8.0\ConnectFour.deps.json
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\bin\Debug\net8.0\ConnectFour.runtimeconfig.json
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\bin\Debug\net8.0\ConnectFour.dll
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\bin\Debug\net8.0\ConnectFour.pdb
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\obj\Debug\net8.0\ConnectFour.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\obj\Debug\net8.0\ConnectFour.AssemblyInfoInputs.cache
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\obj\Debug\net8.0\ConnectFour.AssemblyInfo.cs
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\obj\Debug\net8.0\ConnectFour.csproj.CoreCompileInputs.cache
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\obj\Debug\net8.0\ConnectFour.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\obj\Debug\net8.0\ConnectFour.sourcelink.json
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\obj\Debug\net8.0\scopedcss\Components\Board.razor.rz.scp.css
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\obj\Debug\net8.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\obj\Debug\net8.0\scopedcss\bundle\ConnectFour.styles.css
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\obj\Debug\net8.0\scopedcss\projectbundle\ConnectFour.bundle.scp.css
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\obj\Debug\net8.0\staticwebassets\msbuild.ConnectFour.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\obj\Debug\net8.0\staticwebassets\msbuild.ConnectFour.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\obj\Debug\net8.0\staticwebassets\msbuild.build.ConnectFour.props
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.ConnectFour.props
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.ConnectFour.props
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\obj\Debug\net8.0\ConnectFour.dll
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\obj\Debug\net8.0\refint\ConnectFour.dll
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\obj\Debug\net8.0\ConnectFour.pdb
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\obj\Debug\net8.0\ConnectFour.genruntimeconfig.cache
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\d\W04AssignmentNETBlazorApplication\ConnectFour\ConnectFour\obj\Debug\net8.0\ref\ConnectFour.dll
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\bin\Debug\net8.0\appsettings.json
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\bin\Debug\net8.0\ConnectFour.staticwebassets.endpoints.json
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\bin\Debug\net8.0\ConnectFour.staticwebassets.runtime.json
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\bin\Debug\net8.0\ConnectFour.exe
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\bin\Debug\net8.0\ConnectFour.deps.json
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\bin\Debug\net8.0\ConnectFour.runtimeconfig.json
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\bin\Debug\net8.0\ConnectFour.dll
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\bin\Debug\net8.0\ConnectFour.pdb
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\obj\Debug\net8.0\ConnectFour.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\obj\Debug\net8.0\ConnectFour.AssemblyInfoInputs.cache
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\obj\Debug\net8.0\ConnectFour.AssemblyInfo.cs
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\obj\Debug\net8.0\ConnectFour.csproj.CoreCompileInputs.cache
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\obj\Debug\net8.0\ConnectFour.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\obj\Debug\net8.0\scopedcss\Components\Board.razor.rz.scp.css
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\obj\Debug\net8.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\obj\Debug\net8.0\scopedcss\bundle\ConnectFour.styles.css
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\obj\Debug\net8.0\scopedcss\projectbundle\ConnectFour.bundle.scp.css
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\obj\Debug\net8.0\staticwebassets\msbuild.ConnectFour.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\obj\Debug\net8.0\staticwebassets\msbuild.ConnectFour.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\obj\Debug\net8.0\staticwebassets\msbuild.build.ConnectFour.props
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.ConnectFour.props
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.ConnectFour.props
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\obj\Debug\net8.0\ConnectFour.dll
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\obj\Debug\net8.0\refint\ConnectFour.dll
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\obj\Debug\net8.0\ConnectFour.pdb
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\obj\Debug\net8.0\ConnectFour.genruntimeconfig.cache
+C:\Users\Daniel Romero\Desktop\patehay\nets\w4\ConnectFour\obj\Debug\net8.0\ref\ConnectFour.dll
